@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <title></title>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nata+Sans:wght@100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    </head>
+    <body>
+    <script src="script.js"></script>
+    <header>
+        <h1>The Fitness Dice!</h1>
+    </header>
+    <button id="dice" onclick="trigger()">Click To Roll</button>
+    <div class="description">
+        <h3>Description</h3>
+        <p>The Fitness Dice is a digital dice designed to generate random exercises for Yoga, Martial Arts, etc.
+        <br>
+        I got the inspiration for this project from the fitness dice that would be used in my Taekwondo
+        classes, 
+        <br>
+        but due to the fact that I was too lazy to buy the fitness dice online to use in home, I decided
+        to make this project for myself and you guys! :D
+        </p>
+    </div>
+   <div class="description">
+    <h3>The number of visitors is : <span id="cntr">0</span></h3>
+  </div>
+
+  <script>
+    function counter_fn() {
+      var counter = document.getElementById("cntr");
+      var count = 0;
+      count = counter.value;
+      count = count + 1;
+      counter.innerHTML = count;
+    }
+    window.onload = counter_fn;
+  </script>
+    </body>
+</html>
